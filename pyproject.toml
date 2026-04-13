@@ -9,7 +9,7 @@ description = "Simple tracker for Heroku apps deployed from a Heroku button"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "aiohttp>=3.11.12",
+    "aiohttp>=3.13.5",
 ]
 
 
